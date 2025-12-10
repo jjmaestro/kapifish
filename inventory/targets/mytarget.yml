@@ -1,0 +1,21 @@
+---
+classes:
+  - kapitan.generators.kgenlib
+  - generators.ocean.fish
+
+parameters:
+  target: ${_reclass_:name:full}
+
+  kapitan:
+    vars:
+      target: ${target}
+
+  generators:
+    ocean:
+      fish:
+        cod:
+          family: Gadidae
+
+        blue_shark:
+          name: blue-shark
+          family: Carcharhinidae
