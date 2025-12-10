@@ -1,0 +1,9 @@
+[project]
+name = "kapifish"
+version = "0.0.0"
+description = "Testing kapitan with the simplest generator possible"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "kapitan==0.34.7",
+]
